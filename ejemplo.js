@@ -15,6 +15,6 @@ function Dividir(a,b){
     return a/b;
 }
 console.log(Sumar(4,3));
-console.log(Restar(3,4));
+console.log(Restar(8,4));
 console.log(Multiplicar(4,4));
 console.log(Dividir(4,2));
