@@ -3,7 +3,7 @@ function Sumar(a,b){
     return a+b;
 }
 //Funcion de retar
-function Restar(a,b){
+const Restar=(a,b)=>{
     return a-b;
 }
 //Funcion de multiplicar
